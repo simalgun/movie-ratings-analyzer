@@ -1,0 +1,35 @@
+movie_id,title,genre,release_date,rating,duration
+001,Inception, Sci-Fi ,16/07/2010,8.8,148 min
+001,Inception, Sci-Fi ,16/07/2010,8.8,148 min
+002,  Titanic ,ROMANCE,19/12/1997,7.9,195 min
+003,Joker,drama,04/10/2019,—,122 min
+004,Avatar,scifi,18/12/2009,"7,9",162 min
+005,Movie X,Action,31/04/2020,15,2 h
+,Unknown Film,Drama,01/01/2001,6.0,90 min
+006,Interstellar,Science Fiction,07/11/2014,8.7,169 min
+007,The Dark Knight,action,18/07/2008,9.0,152 min
+007,The Dark Knight Rises,Action,20/07/2012,8.4,164 min
+008,La La Land,Romance ,09/12/2016,8.0,128 min
+009,Parasite,DRAMA|Thriller,30/05/2019,8.5,132 min
+010,Mad Max: Fury Road,Action,15/05/2015,8.1,2 h
+011,Whiplash, drama,10/10/2014,8.5,106 min
+012,Up,Animation,29/05/2009,8.3,96 min
+013,Coco,animation ,27/10/2017,8.4,105 MIN
+014,Gladiator,Action,05/05/2000,8.5,—
+015,Her,Romance,18/12/2013,-1,126 min
+016,Metropolis,sci fi,10/03/1850,8.3,153 min
+017,Future Film,Drama,01/01/2099,7.0,100 min
+018,Memento,Thriller,25/05/2001,8.4,113min
+019,Seven,Thriller,22/09/1995,8.6,127 min
+020,Ghost Movie,?,12/02/2012,6.5,3 hours
+021,Frozen,Animation,27/11/2013,7.4,102 min
+022,Blank Duration,Comedy,05/05/2005,6.8,0 min
+023,Old Boy,Thriller,21/11/2003,N/A,120 min
+024,Toy Story,Animation,22/11/1995,8.3,81 min
+025,The Matrix,Sci-Fi,31/03/1999,8.7,136 min
+026,Alien,Sci-Fi,25/05/1979,8.5,117 min
+027,Superbad,Comedy,17/08/2007,7.6,113 min
+028,Bridesmaids,comedy,13/05/2011,6,125 min
+029,Heat,Action|Crime,15/12/1995,8.3,170 min
+030,Rocky,Drama,21/11/1976,8.1,119 min
+031,Moonlight,Drama,21/10/2016,95,111 min
