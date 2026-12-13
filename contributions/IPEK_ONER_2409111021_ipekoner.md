@@ -1,4 +1,4 @@
-# Contribution: Ipek Oner (2409111021)
+# Contribution: Ipek Oner (2409111021,@ipekonerr)
 
 ## My responsibility
 
